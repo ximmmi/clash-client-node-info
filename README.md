@@ -10,11 +10,11 @@
 
 - **一键导入**：
   ```text
-  loon://import?plugin=https://raw.githubusercontent.com/823155705/clash-client-node-info/main/xream-loon-node-info.lpx
+  loon://import?plugin=https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/xream-loon-node-info.lpx
   ```
 - **订阅链接**：
   ```text
-  https://raw.githubusercontent.com/823155705/clash-client-node-info/main/xream-loon-node-info.lpx
+  https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/xream-loon-node-info.lpx
   ```
 
 导入后，在节点列表中**长按任意节点**即可选择对应检测项。脚本会直接读取节点配置并通过独立连接发起测试，无需开启外部控制器，也不会打断或切换当前正在使用的网络连接。
@@ -24,7 +24,7 @@
 在「模块」页面点击右上角 `+` 导入以下链接：
 
 ```text
-https://raw.githubusercontent.com/823155705/clash-client-node-info/main/xream-clash-node-info.plugin
+https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/xream-clash-node-info.plugin
 ```
 
 首次使用建议完成以下两项设置：
@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/823155705/clash-client-node-info/main/xream-cl
 1. **开启 HTTPS 解密**：在「模块」页面顶部打开「HTTPS 解密」并生成证书（仅用于本地测试请求转发，无需在系统设置中安装信任证书）。若未开启，测试时会临时切换至目标节点并在结束后自动还原。
 2. **填写外部控制器密钥**：前往「设置 -> 客户端设置 -> 外部控制器」选择「本机」，重连一次连接后，将页面显示的密钥填入本模块设置的「外部控制器密钥」中，用于读取节点中转入口地址。
 
-> 其他支持通用脚本的客户端（如 Surge、Stash、Shadowrocket、Egern）可直接引用仓库根目录下的 [`xream-node-info.js`](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/xream-node-info.js)。
+> 其他支持通用脚本的客户端（如 Surge、Stash、Shadowrocket、Egern）可直接引用仓库根目录下的 [`xream-node-info.js`](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/xream-node-info.js)。
 
 ## 检测项说明
 
@@ -50,10 +50,10 @@ https://raw.githubusercontent.com/823155705/clash-client-node-info/main/xream-cl
 
 | 插件名称 | 功能说明 | Loon (`.lpx`) | Clash-Client (`.plugin`) |
 | :--- | :--- | :--- | :--- |
-| 开屏与广告拦截 | 拦截常见国内 App 开屏广告与广告联盟域名 | [订阅链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/loon-ad-guard.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/loon-ad-guard.lpx) | [模块链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/plugins/clash-ad-guard.plugin) |
-| HTTPDNS 拦截 | 拦截常见 App 的 HTTPDNS 请求，防止分流绕过与 DNS 泄露 | [订阅链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/kelee-httpdns-guard.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/kelee-httpdns-guard.lpx) | [模块链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/plugins/kelee-httpdns-guard.plugin) |
-| 外链直跳 | 自动跳过微信、QQ、知乎、微博、CSDN、掘金、简书外链中转页 | [订阅链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/kelee-link-unlock.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/kelee-link-unlock.lpx) | [模块链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/plugins/kelee-link-unlock.plugin) |
-| Google 与 TestFlight 解锁 | 将 `google.cn` 重定向至 `google.com`，并解除 TestFlight 区域限制 | [订阅链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/kelee-google-tf-unlock.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/823155705/clash-client-node-info/main/loon/plugins/kelee-google-tf-unlock.lpx) | [模块链接](https://raw.githubusercontent.com/823155705/clash-client-node-info/main/plugins/kelee-google-tf-unlock.plugin) |
+| 开屏与广告拦截 | 拦截常见国内 App 开屏广告与广告联盟域名 | [订阅链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/loon-ad-guard.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/loon-ad-guard.lpx) | [模块链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/plugins/clash-ad-guard.plugin) |
+| HTTPDNS 拦截 | 拦截常见 App 的 HTTPDNS 请求，防止分流绕过与 DNS 泄露 | [订阅链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/kelee-httpdns-guard.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/kelee-httpdns-guard.lpx) | [模块链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/plugins/kelee-httpdns-guard.plugin) |
+| 外链直跳 | 自动跳过微信、QQ、知乎、微博、CSDN、掘金、简书外链中转页 | [订阅链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/kelee-link-unlock.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/kelee-link-unlock.lpx) | [模块链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/plugins/kelee-link-unlock.plugin) |
+| Google 与 TestFlight 解锁 | 将 `google.cn` 重定向至 `google.com`，并解除 TestFlight 区域限制 | [订阅链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/kelee-google-tf-unlock.lpx) · [一键导入](loon://import?plugin=https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/loon/plugins/kelee-google-tf-unlock.lpx) | [模块链接](https://raw.githubusercontent.com/ximmmi/clash-client-node-info/main/plugins/kelee-google-tf-unlock.plugin) |
 
 ## 本地开发与测试
 

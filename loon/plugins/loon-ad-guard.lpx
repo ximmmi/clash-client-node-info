@@ -1,12 +1,12 @@
 #!name=开屏与广告拦截
 #!desc=拦截常见国内 App 开屏广告与广告联盟域名。
-#!openUrl=https://github.com/823155705/clash-client-node-info
+#!openUrl=https://github.com/ximmmi/clash-client-node-info
 #!author=小鸣
 #!tag=广告拦截
 #!system=iOS,iPadOS,macOS,tvOS
 #!system_version=
 #!loon_version=3.5.1(983)
-#!homepage=https://github.com/823155705/clash-client-node-info
+#!homepage=https://github.com/ximmmi/clash-client-node-info
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Advertising.png
 #!date=2026-11-17
 

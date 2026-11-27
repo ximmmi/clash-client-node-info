@@ -5,7 +5,7 @@
  * 适用环境：Loon / Clash-Client / Surge / Stash / Shadowrocket / Egern
  *
  * Author: 小鸣
- * Repository: https://github.com/823155705/clash-client-node-info
+ * Repository: https://github.com/ximmmi/clash-client-node-info
  * License: GPL-3.0-or-later
  */
 

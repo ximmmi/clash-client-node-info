@@ -436,7 +436,7 @@ for (const rel of lpxFiles) {
     const { errors, meta } = validateLoonLpxContent(content, rel);
     assert.deepEqual(errors, [], `发现违规项:\n  - ${errors.join('\n  - ')}`);
     assert.equal(meta.get('author'), '小鸣');
-    assert.equal(meta.get('homepage'), 'https://github.com/823155705/clash-client-node-info');
+    assert.equal(meta.get('homepage'), 'https://github.com/ximmmi/clash-client-node-info');
   });
 }
 
@@ -497,7 +497,7 @@ runTest('xream-loon-node-info.lpx 核心配置专项核验（v3.1.0 + 精简菜�
     meta.get('desc'),
     '长按节点查询入口与落地链路、IP 纯净度、流媒体及 AI 解锁状态。详细说明见 GitHub 主页。'
   );
-  assert.equal(meta.get('openUrl'), 'https://github.com/823155705/clash-client-node-info');
+  assert.equal(meta.get('openUrl'), 'https://github.com/ximmmi/clash-client-node-info');
   assert.equal(meta.get('tag'), '节点检测');
 
   assert.deepEqual(
@@ -530,7 +530,7 @@ runTest('xream-loon-node-info.lpx 核心配置专项核验（v3.1.0 + 精简菜�
 
   // 5 条脚本全部指向 v3.1.0 通用入口产物且菜单名已精简
   const scriptMatches = content.match(
-    /script\("https:\/\/raw\.githubusercontent\.com\/823155705\/clash-client-node-info\/main\/xream-node-info\.js\?v=3\.1\.0"/g
+    /script\("https:\/\/raw\.githubusercontent\.com\/ximmmi\/clash-client-node-info\/main\/xream-node-info\.js\?v=3\.1\.0"/g
   );
   assert.equal(scriptMatches && scriptMatches.length, 5);
   assert.match(content, /tag="节点链路查询",\s*img_url="globe\.asia\.australia\.system",\s*timeout=45/);
@@ -586,7 +586,7 @@ for (const rel of pluginFiles) {
     assert.match(content, /^#!author=小鸣$/m, `${rel} #!author 应统一为 小鸣`);
     assert.match(
       content,
-      /^#!homepage=https:\/\/github\.com\/823155705\/clash-client-node-info$/m,
+      /^#!homepage=https:\/\/github\.com\/ximmmi\/clash-client-node-info$/m,
       `${rel} #!homepage 不一致`
     );
 
@@ -687,7 +687,7 @@ runTest('所有 .lpx / .plugin 引用的仓库远程脚本均带 ?v=3.1.0 且本
   const referencedRelScripts = new Set();
   for (const { rel, content } of allPluginContents) {
     const urlMatches = content.matchAll(
-      /https:\/\/raw\.githubusercontent\.com\/823155705\/clash-client-node-info\/main\/([^\s",)]+)/g
+      /https:\/\/raw\.githubusercontent\.com\/ximmmi\/clash-client-node-info\/main\/([^\s",)]+)/g
     );
     for (const m of urlMatches) {
       const fullTarget = m[1];
